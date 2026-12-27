@@ -7,6 +7,15 @@ Every Claude Code chat in one place, plus a notes vault (the Brain) that fills i
 - A Home screen with what is waiting for you, your Claude limits and a quick to-do box.
 - A password-locked folder for passwords and private notes, encrypted on your PC.
 
+## Quick setup
+
+1. Install [Git for Windows](https://git-scm.com/download/win) if you do not have it.
+2. Install Claude Code: open PowerShell, run `irm https://claude.ai/install.ps1 | iex`, then run `claude` once and sign in.
+3. Download `Jarvis-Setup-<version>.exe` from [Releases](../../releases/latest) and run it. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**.
+4. Open Jarvis and click **Continue**, **Start a new Brain**, **Continue**, **Connect Jarvis to Claude Code**, **Done**.
+
+That's it. The rest of this page has the details.
+
 ## What you need
 
 - Windows 10 or 11, 64-bit.
