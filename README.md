@@ -11,6 +11,7 @@ Every Claude Code chat in one place, plus a notes vault (the Brain) that fills i
 
 - Windows 10 or 11, 64-bit.
 - [Claude Code](https://claude.com/claude-code) installed and signed in. Jarvis uses your own Claude subscription.
+- [Git for Windows](https://git-scm.com/download/win). Claude Code on Windows needs it too; Jarvis keeps the history of your notes with it.
 
 ## Install
 
@@ -35,3 +36,5 @@ Writing notes from your chats uses a small part of your Claude usage (a short ca
 2. Windows Settings → Apps → Jarvis → Uninstall.
 
 Your Jarvis folder (notes and data) stays where you chose; delete it yourself if you no longer want it.
+
+Jarvis also keeps a small folder, `%LOCALAPPDATA%\Jarvis`, that remembers where your Jarvis folder is. Delete it too if you want a completely fresh start next time.
